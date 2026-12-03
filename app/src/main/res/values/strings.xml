@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Supreme ON</string>
+    <string name="accessibility_service_description">Supreme ON uses Accessibility window-state events strictly to identify which application currently holds foreground focus for single-app screen-time and battery attribution. No passwords, typed text, personal messages, or screen content are ever read or stored.</string>
+    <string name="notification_channel_monitoring">Background Monitoring</string>
+    <string name="notification_channel_monitoring_desc">Persistent status notification for active device telemetry</string>
+    <string name="notification_channel_alerts">Device Intelligence Alerts</string>
+    <string name="notification_channel_alerts_desc">Optional alerts for screen time, data allowance, and battery anomalies</string>
+</resources>

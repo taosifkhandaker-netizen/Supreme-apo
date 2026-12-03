@@ -1,0 +1,6 @@
+{
+  "name": "Supreme ON",
+  "description": "Offline Android device intelligence platform for app usage, screen time, battery health, energy attribution, network traffic, USB peripherals, and charging analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

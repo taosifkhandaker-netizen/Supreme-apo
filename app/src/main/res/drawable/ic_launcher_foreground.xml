@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer power ring arc -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M54,24 C37.43,24 24,37.43 24,54 C24,70.57 37.43,84 54,84 C70.57,84 84,70.57 84,54 C84,45.8 80.7,38.37 75.36,32.95 L70.25,38.05 C74.3,42.16 76.8,47.8 76.8,54 C76.8,66.59 66.59,76.8 54,76.8 C41.41,76.8 31.2,66.59 31.2,54 C31.2,41.41 41.41,31.2 54,31.2 C60.2,31.2 65.84,33.7 69.95,37.75 L75.05,32.64 C69.63,27.3 62.2,24 54,24 Z" />
+    <!-- Inner energy bolt / ON core -->
+    <path
+        android:fillColor="#64FFDA"
+        android:pathData="M57.5,33 L43,55 L53,55 L50.5,75 L65,53 L55,53 Z" />
+</vector>
